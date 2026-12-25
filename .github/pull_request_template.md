@@ -21,6 +21,8 @@ Kept the desktop layout unchanged.
 <img width="749" height="1200" alt="Screenshot 2026-11-17 133801" src="https://github.com/user-attachments/assets/f6ad6820-c97c-4db6-b1c5-3c65911b3c93" />
 
 <img width="830" height="1254" alt="Screenshot 2026-11-17 140901" src="https://github.com/user-attachments/assets/a6d58675-2c3e-4e27-b9d1-52e16a1c7797" />
+<img width="577" height="1009" alt="Screenshot 2026-12-24 192334" src="https://github.com/user-attachments/assets/fc24039d-0b29-4097-ae08-fdb132aa7f8b" />
+
 
 
 ## After
@@ -32,6 +34,7 @@ Kept the desktop layout unchanged.
 <img width="831" height="1236" alt="Screenshot 2026-11-17 133810" src="https://github.com/user-attachments/assets/272f1aa4-af65-4865-a928-ed4910aa888f" />
 <img width="894" height="1238" alt="Screenshot 2026-11-17 140915" src="https://github.com/user-attachments/assets/9c53c44e-0524-4274-b4e9-cd313f7e95ed" />
 <img width="849" height="1266" alt="Screenshot 2026-11-17 133820" src="https://github.com/user-attachments/assets/cdeac892-888f-4be5-99f2-1ed1e7396fc3" />
+<img width="601" height="1015" alt="Screenshot 2026-12-24 193047" src="https://github.com/user-attachments/assets/275c97b8-df69-4687-8211-2650e5e66cb4" />
 
 
 

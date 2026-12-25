@@ -820,6 +820,10 @@ img {
   h1 {
     font-size: 34px;
   }
+  
+  .hero-inner {
+    flex-direction: column-reverse;
+  }
 
   .card-grid {
     grid-template-columns: 1fr;
