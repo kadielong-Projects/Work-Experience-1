@@ -788,7 +788,7 @@ img {
   }
 
  .hero-inner {
-    flex-direction: column;
+    flex-direction: column-reverse;
     gap: 32px;
   }
 
@@ -820,8 +820,8 @@ img {
   h1 {
     font-size: 34px;
   }
-  
-  .hero-inner {
+
+ .hero-inner {
     flex-direction: column-reverse;
   }
 
